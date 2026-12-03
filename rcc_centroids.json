@@ -1,0 +1,87 @@
+{
+  "High Plains": {
+    "lat": 42.121,
+    "lon": -102.411,
+    "states": [
+      "CO",
+      "KS",
+      "NE",
+      "ND",
+      "SD",
+      "WY"
+    ]
+  },
+  "Midwest": {
+    "lat": 42.293,
+    "lon": -89.23,
+    "states": [
+      "IL",
+      "IN",
+      "IA",
+      "KY",
+      "MI",
+      "MN",
+      "MO",
+      "OH",
+      "WI"
+    ]
+  },
+  "Northeast": {
+    "lat": 42.106,
+    "lon": -75.227,
+    "states": [
+      "ME",
+      "NH",
+      "VT",
+      "MA",
+      "CT",
+      "RI",
+      "DE",
+      "NY",
+      "PA",
+      "NJ",
+      "MD",
+      "WV",
+      "DC"
+    ]
+  },
+  "Southeast": {
+    "lat": 33.2,
+    "lon": -82.247,
+    "states": [
+      "AL",
+      "FL",
+      "GA",
+      "NC",
+      "SC",
+      "VA"
+    ]
+  },
+  "Southern": {
+    "lat": 32.867,
+    "lon": -95.848,
+    "states": [
+      "AR",
+      "TN",
+      "TX",
+      "LA",
+      "MS",
+      "OK"
+    ]
+  },
+  "Western": {
+    "lat": 40.445,
+    "lon": -114.139,
+    "states": [
+      "AZ",
+      "CA",
+      "ID",
+      "MT",
+      "NV",
+      "NM",
+      "OR",
+      "UT",
+      "WA"
+    ]
+  }
+}
